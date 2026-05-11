@@ -1,0 +1,51 @@
+{
+  "upload_type": "software",
+  "title": "DriftBench: Behavioral Regression Benchmark for AI-Generated Code",
+  "description": "DriftBench is a behavioral regression benchmark for evaluating AI-generated code, consisting of 18 single-site and 3 multi-site bug predicates planted across two versions (v1 reference, v2 candidate) of a Python HTTP service codebase. The release includes the bug predicates, v1/v2 source trees, HTTP replay corpus, all 17 models' trial JSONs from the companion paper, analysis scripts, and the agent-mode harness. Companion paper: 'Network Comparison Application Security Testing (NCAST) for AI-Generated Code: A 17-Model, 6-Provider Evaluation' (Curtail, Inc. and U.S. Air Force Research Laboratory, 2026).",
+  "creators": [
+    {
+      "name": "Lister Aley, Skyler",
+      "affiliation": "Curtail, Inc."
+    },
+    {
+      "name": "Ross, Robert F.",
+      "affiliation": "Curtail, Inc."
+    },
+    {
+      "name": "Huerta, Frank",
+      "affiliation": "Curtail, Inc."
+    },
+    {
+      "name": "Zafar, Qasim",
+      "affiliation": "U.S. Air Force Research Laboratory"
+    },
+    {
+      "name": "Anderson, Matthew",
+      "affiliation": "U.S. Air Force Research Laboratory"
+    }
+  ],
+  "keywords": [
+    "AI code safety",
+    "behavioral regression",
+    "LLM benchmark",
+    "NCAST",
+    "software testing",
+    "drift detection",
+    "automated program repair",
+    "agent-mode evaluation",
+    "behavioral comparison"
+  ],
+  "license": "MIT",
+  "access_right": "open",
+  "language": "eng",
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/Curtail-Inc/DriftBench",
+      "relation": "isSupplementTo",
+      "resource_type": "software",
+      "scheme": "url"
+    }
+  ],
+  "communities": [],
+  "notes": "DriftBench is released under the MIT License. The companion NCAST paper documents the benchmark construction, the 17-model evaluation, and the v5.3+v5.4 length-matched ablation (p < 1e-4 after Holm-Bonferroni). NCAST is protected by US Patents 10,432,659; 10,462,256; 10,986,119; 11,122,143; 11,416,386; 11,637,856 (assigned to Curtail, Inc.). The benchmark itself is not patent-encumbered; the patents cover the NCAST behavioral-comparison method, which is referenced but not implemented in this repository."
+}
