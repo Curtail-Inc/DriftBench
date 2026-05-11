@@ -1,5 +1,8 @@
 # DriftBench — Behavioral Regression Benchmark for AI-Generated Code
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.20117423.svg)](https://doi.org/10.5281/zenodo.20117423)
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
+
 DriftBench is a benchmark suite for evaluating tools and AI agents that detect
 silent behavioral regressions between two versions of an HTTP service.
 
