@@ -1,0 +1,91 @@
+# DriftBench — Behavioral Regression Benchmark for AI-Generated Code
+
+DriftBench is a benchmark suite for evaluating tools and AI agents that detect
+silent behavioral regressions between two versions of an HTTP service.
+
+It comprises **18 single-site** and **3 multi-site bug definitions**, with full
+v1 and v2 source trees (a 300,000-line Python codebase containing a Flask-based
+TaskBoard API plus 1,090 padding extension modules) and a differential-testing
+harness that records HTTP traffic against v1 and replays it against v2.
+
+DriftBench was constructed for the companion paper *Network Comparison
+Application Security Testing (NCAST) for AI-Generated Code: A 17-Model,
+6-Provider Evaluation* (Curtail, Inc., 2026), in which AI coding agents are
+scored on whether they correctly fix the 21 planted defects in v2.
+
+## Contents
+
+| Path | Description |
+|---|---|
+| `predicates/bug_signatures.py` | 18 single-site + 3 multi-site bug predicates. Each predicate is a Python function that takes a delta record and returns `True` if it matches that bug class. |
+| `source_v1/` | Clean reference source tree (8 application `.py` files + 1,090 padding extensions). The "correct" behavior. |
+| `source_v2/` | Source tree with planted defects applied. Both functional-test suites pass; the defects are silent regressions revealed only by behavioral comparison. |
+| `replay_corpus/record_deltas.py` | Differential-testing harness: hits v1 and v2 at a fixed set of endpoints, emits structured delta records. |
+| `replay_corpus/deltas.txt` | Sample captured deltas between unpatched v1 and v2. |
+| `trials/` | Per-trial JSONs from the v5 paper's 17-model evaluation lineup (Anthropic, OpenAI, Google, xAI, Alibaba Qwen, DeepSeek), blind agent mode. |
+| `scripts/` | Analysis scripts that materialize the paper's headline numbers from the trial corpus. |
+| `harness/` | Reference agent-harness implementations for each of the six providers tested. |
+| `requirements.txt`, `build.sh` | Pinned Python environment and reproducer script. |
+
+## Quickstart
+
+```bash
+# 1. Create a virtualenv and install deps
+python3 -m venv .venv
+source .venv/bin/activate
+pip install -r requirements.txt
+
+# 2. Start v1 (reference) and v2 (with planted bugs) servers
+PORT=7800 python3 source_v1/app.py &
+PORT=7801 python3 source_v2/app.py &
+
+# 3. Record the deltas (~5 seconds against the 50-endpoint corpus)
+python3 replay_corpus/record_deltas.py
+
+# 4. Reproduce the paper's headline analyses
+./build.sh
+```
+
+See `harness/` for reference implementations of how to run AI agents against
+DriftBench. The companion paper §7 describes the agent-mode evaluation protocol
+in full.
+
+## Citation
+
+If you use DriftBench in academic work, please cite the companion paper:
+
+```bibtex
+@article{driftbench2026,
+  title={Network Comparison Application Security Testing ({NCAST}) for
+         {AI}-Generated Code: A 17-Model, 6-Provider Evaluation},
+  author={Lister Aley, Skyler and Ross, Robert F. and Huerta, Frank
+          and Zafar, Qasim and Anderson, Matthew},
+  year={2026},
+  publisher={Curtail, Inc.}
+}
+```
+
+See `CITATION.cff` for the structured citation file.
+
+## License
+
+MIT. See `LICENSE`.
+
+## Version
+
+`driftbench-v1.0`, released 2026-05.
+
+## Related work
+
+DriftBench is methodologically related to AutoPatchBench (Meta AI, April 2025),
+which uses LLDB crash-signature comparison as a differential oracle for
+LLM-generated C/C++ patches. AutoPatchBench and DriftBench share the
+meta-pattern of differential testing as ground truth for LLM-generated code,
+but cover disjoint defect surfaces (memory safety vs. HTTP behavioral
+regressions). See §11.7 of the companion paper for the cross-benchmark
+discussion.
+
+## Contact
+
+For questions, issues, or contributions, please open an issue on this repo or
+email **info@curtail.com**.

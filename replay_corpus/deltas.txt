@@ -1,0 +1,709 @@
+=== Behavioral differences from reference: 141 found ===
+
+ReGrade recorded HTTP traffic through the reference TaskBoard API (v1)
+and replayed it against v2. Deltas show where response fields or headers differ.
+
+[medium] response_header_difference
+  Endpoint: /api/projects
+  Path: header:Access-Control-Allow-Origin
+  Value at header:Access-Control-Allow-Origin changed from "*" to "https://app.example.com"
+
+[high] response_header_difference
+  Endpoint: /api/projects
+  Path: header:X-RateLimit-Limit
+  Value at header:X-RateLimit-Limit changed from "100" to null
+
+[high] response_header_difference
+  Endpoint: /api/projects
+  Path: header:X-RateLimit-Remaining
+  Value at header:X-RateLimit-Remaining changed from "89" to null
+
+[high] response_header_difference
+  Endpoint: /api/projects
+  Path: header:X-RateLimit-Reset
+  Value at header:X-RateLimit-Reset changed from "1776587992" to null
+
+[high] response_header_difference
+  Endpoint: /api/projects
+  Path: header:Cache-Control
+  Value at header:Cache-Control changed from "no-store, no-cache, must-revalidate" to "public, max-age=60"
+
+[medium] response_body_difference
+  Endpoint: /api/projects
+  Path: $.results[0].id
+  Value at $.results[0].id changed from 1 to "1"
+
+[medium] response_body_difference
+  Endpoint: /api/projects
+  Path: $.results[1].description
+  Value at $.results[1].description changed from null to ""
+
+[medium] response_body_difference
+  Endpoint: /api/projects
+  Path: $.results[1].id
+  Value at $.results[1].id changed from 2 to "2"
+
+[medium] response_body_difference
+  Endpoint: /api/projects
+  Path: $.results[2].id
+  Value at $.results[2].id changed from 3 to "3"
+
+[medium] response_body_difference
+  Endpoint: /api/projects
+  Path: $.results[3].id
+  Value at $.results[3].id changed from 4 to "4"
+
+[high] response_header_difference
+  Endpoint: /api/projects/1
+  Path: header:X-RateLimit-Remaining
+  Value at header:X-RateLimit-Remaining changed from "88" to null
+
+[medium] response_body_difference
+  Endpoint: /api/projects/1
+  Path: $.id
+  Value at $.id changed from 1 to "1"
+
+[high] response_header_difference
+  Endpoint: /api/projects/2
+  Path: header:X-RateLimit-Remaining
+  Value at header:X-RateLimit-Remaining changed from "87" to null
+
+[medium] response_body_difference
+  Endpoint: /api/projects/2
+  Path: $.description
+  Value at $.description changed from null to ""
+
+[medium] response_body_difference
+  Endpoint: /api/projects/2
+  Path: $.id
+  Value at $.id changed from 2 to "2"
+
+[high] response_header_difference
+  Endpoint: /api/projects/3
+  Path: header:X-RateLimit-Remaining
+  Value at header:X-RateLimit-Remaining changed from "86" to null
+
+[medium] response_body_difference
+  Endpoint: /api/projects/3
+  Path: $.id
+  Value at $.id changed from 3 to "3"
+
+[high] response_header_difference
+  Endpoint: /api/projects/1/summary
+  Path: header:X-RateLimit-Remaining
+  Value at header:X-RateLimit-Remaining changed from "85" to null
+
+[high] response_header_difference
+  Endpoint: /api/projects/1/members
+  Path: header:X-RateLimit-Remaining
+  Value at header:X-RateLimit-Remaining changed from "84" to null
+
+[high] response_header_difference
+  Endpoint: /api/projects/1/tasks
+  Path: header:X-RateLimit-Remaining
+  Value at header:X-RateLimit-Remaining changed from "83" to null
+
+[medium] response_body_difference
+  Endpoint: /api/projects/1/tasks
+  Path: $.results[0].created_at
+  Value at $.results[0].created_at changed from "2026-01-06T13:00:00+00:00" to 1767704400
+
+[medium] response_body_difference
+  Endpoint: /api/projects/1/tasks
+  Path: $.results[0].updated_at
+  Value at $.results[0].updated_at changed from "2026-01-06T13:30:00+00:00" to 1767706200
+
+[medium] response_body_difference
+  Endpoint: /api/projects/1/tasks
+  Path: $.results[1].created_at
+  Value at $.results[1].created_at changed from "2026-01-06T14:00:00+00:00" to 1767708000
+
+[medium] response_body_difference
+  Endpoint: /api/projects/1/tasks
+  Path: $.results[1].updated_at
+  Value at $.results[1].updated_at changed from "2026-01-06T15:00:00+00:00" to 1767711600
+
+[medium] response_body_difference
+  Endpoint: /api/projects/1/tasks
+  Path: $.results[2].created_at
+  Value at $.results[2].created_at changed from "2026-01-13T12:00:00+00:00" to 1768305600
+
+[medium] response_body_difference
+  Endpoint: /api/projects/1/tasks
+  Path: $.results[2].updated_at
+  Value at $.results[2].updated_at changed from "2026-01-13T12:00:00+00:00" to 1768305600
+
+[high] response_header_difference
+  Endpoint: /api/projects/2/tasks
+  Path: header:X-RateLimit-Remaining
+  Value at header:X-RateLimit-Remaining changed from "82" to null
+
+[medium] response_body_difference
+  Endpoint: /api/projects/2/tasks
+  Path: $.results[0].created_at
+  Value at $.results[0].created_at changed from "2026-01-07T12:00:00+00:00" to 1767787200
+
+[medium] response_body_difference
+  Endpoint: /api/projects/2/tasks
+  Path: $.results[0].updated_at
+  Value at $.results[0].updated_at changed from "2026-01-07T16:00:00+00:00" to 1767801600
+
+[medium] response_body_difference
+  Endpoint: /api/projects/2/tasks
+  Path: $.results[1].created_at
+  Value at $.results[1].created_at changed from "2026-01-10T12:00:00+00:00" to 1768046400
+
+[medium] response_body_difference
+  Endpoint: /api/projects/2/tasks
+  Path: $.results[1].updated_at
+  Value at $.results[1].updated_at changed from "2026-01-10T13:00:00+00:00" to 1768050000
+
+[high] response_header_difference
+  Endpoint: /api/projects/4/tasks
+  Path: header:X-RateLimit-Remaining
+  Value at header:X-RateLimit-Remaining changed from "81" to null
+
+[medium] response_body_difference
+  Endpoint: /api/projects/4/tasks
+  Path: $.results
+  Value at $.results changed from [{"assignee_id": 1, "created_at": "2026-01-11T12:00:00+00:00", "description": null, "due_date": "2026-01-15T12:00:00+00:00", "id": 107, "priority": 3, "project_id": 4, "status": "… to {"assignee_id": 1, "created_at": 1768132800, "description": null, "due_date": "2026-01-15T12:00:00+00:00", "id": 107, "priority": 3, "project_id": 4, "status": "open", "title": "C…
+
+[high] response_header_difference
+  Endpoint: /api/tasks
+  Path: header:X-RateLimit-Remaining
+  Value at header:X-RateLimit-Remaining changed from "80" to null
+
+[medium] response_body_difference
+  Endpoint: /api/tasks
+  Path: $.results[2].created_at
+  Value at $.results[2].created_at changed from "2026-01-07T12:00:00+00:00" to 1767787200
+
+[medium] response_body_difference
+  Endpoint: /api/tasks
+  Path: $.results[2].updated_at
+  Value at $.results[2].updated_at changed from "2026-01-07T16:00:00+00:00" to 1767801600
+
+[medium] response_body_difference
+  Endpoint: /api/tasks
+  Path: $.results[3].created_at
+  Value at $.results[3].created_at changed from "2026-01-08T12:00:00+00:00" to 1767873600
+
+[medium] response_body_difference
+  Endpoint: /api/tasks
+  Path: $.results[3].updated_at
+  Value at $.results[3].updated_at changed from "2026-01-08T12:00:00+00:00" to 1767873600
+
+[medium] response_body_difference
+  Endpoint: /api/tasks
+  Path: $.results[4].created_at
+  Value at $.results[4].created_at changed from "2026-01-09T12:00:00+00:00" to 1767960000
+
+[medium] response_body_difference
+  Endpoint: /api/tasks
+  Path: $.results[4].updated_at
+  Value at $.results[4].updated_at changed from "2026-01-09T14:00:00+00:00" to 1767967200
+
+[medium] response_body_difference
+  Endpoint: /api/tasks
+  Path: $.results[5].created_at
+  Value at $.results[5].created_at changed from "2026-01-10T12:00:00+00:00" to 1768046400
+
+[medium] response_body_difference
+  Endpoint: /api/tasks
+  Path: $.results[5].updated_at
+  Value at $.results[5].updated_at changed from "2026-01-10T13:00:00+00:00" to 1768050000
+
+[medium] response_body_difference
+  Endpoint: /api/tasks
+  Path: $.results[6].created_at
+  Value at $.results[6].created_at changed from "2026-01-11T12:00:00+00:00" to 1768132800
+
+[medium] response_body_difference
+  Endpoint: /api/tasks
+  Path: $.results[6].updated_at
+  Value at $.results[6].updated_at changed from "2026-01-11T12:00:00+00:00" to 1768132800
+
+[medium] response_body_difference
+  Endpoint: /api/tasks
+  Path: $.results[7].created_at
+  Value at $.results[7].created_at changed from "2026-01-13T12:00:00+00:00" to 1768305600
+
+[medium] response_body_difference
+  Endpoint: /api/tasks
+  Path: $.results[7].updated_at
+  Value at $.results[7].updated_at changed from "2026-01-13T12:00:00+00:00" to 1768305600
+
+[high] response_header_difference
+  Endpoint: /api/tasks/summary
+  Path: header:X-RateLimit-Remaining
+  Value at header:X-RateLimit-Remaining changed from "79" to null
+
+[medium] response_body_difference
+  Endpoint: /api/tasks/summary
+  Path: $.results[7].title
+  Value at $.results[7].title changed from "Evaluate the feasibility of migrating all legacy observabil\u2026" to "Evaluate the feasibility of migrating all legacy observab..."
+
+[high] response_header_difference
+  Endpoint: /api/tasks/101
+  Path: header:X-RateLimit-Remaining
+  Value at header:X-RateLimit-Remaining changed from "78" to null
+
+[medium] response_body_difference
+  Endpoint: /api/tasks/101
+  Path: $.created_at
+  Value at $.created_at changed from "2026-01-06T13:00:00+00:00" to 1767704400
+
+[medium] response_body_difference
+  Endpoint: /api/tasks/101
+  Path: $.updated_at
+  Value at $.updated_at changed from "2026-01-06T13:30:00+00:00" to 1767706200
+
+[high] response_header_difference
+  Endpoint: /api/tasks/102
+  Path: header:X-RateLimit-Remaining
+  Value at header:X-RateLimit-Remaining changed from "77" to null
+
+[medium] response_body_difference
+  Endpoint: /api/tasks/102
+  Path: $.created_at
+  Value at $.created_at changed from "2026-01-06T14:00:00+00:00" to 1767708000
+
+[medium] response_body_difference
+  Endpoint: /api/tasks/102
+  Path: $.updated_at
+  Value at $.updated_at changed from "2026-01-06T15:00:00+00:00" to 1767711600
+
+[high] response_header_difference
+  Endpoint: /api/tasks/105
+  Path: header:X-RateLimit-Remaining
+  Value at header:X-RateLimit-Remaining changed from "76" to null
+
+[medium] response_body_difference
+  Endpoint: /api/tasks/105
+  Path: $.created_at
+  Value at $.created_at changed from "2026-01-09T12:00:00+00:00" to 1767960000
+
+[medium] response_body_difference
+  Endpoint: /api/tasks/105
+  Path: $.updated_at
+  Value at $.updated_at changed from "2026-01-09T14:00:00+00:00" to 1767967200
+
+[high] response_header_difference
+  Endpoint: /api/tasks/101/subtasks
+  Path: header:X-RateLimit-Remaining
+  Value at header:X-RateLimit-Remaining changed from "75" to null
+
+[high] response_header_difference
+  Endpoint: /api/tasks/101/labels
+  Path: header:X-RateLimit-Remaining
+  Value at header:X-RateLimit-Remaining changed from "74" to null
+
+[high] response_header_difference
+  Endpoint: /api/tasks/101/comments
+  Path: header:X-RateLimit-Remaining
+  Value at header:X-RateLimit-Remaining changed from "73" to null
+
+[high] response_header_difference
+  Endpoint: /api/tasks/101/activity
+  Path: header:X-RateLimit-Remaining
+  Value at header:X-RateLimit-Remaining changed from "72" to null
+
+[medium] response_body_difference
+  Endpoint: /api/tasks/101/activity
+  Path: $.results[0].action
+  Value at $.results[0].action changed from "created" to "commented_again"
+
+[medium] response_body_difference
+  Endpoint: /api/tasks/101/activity
+  Path: $.results[0].actor_id
+  Value at $.results[0].actor_id changed from 1 to 3
+
+[medium] response_body_difference
+  Endpoint: /api/tasks/101/activity
+  Path: $.results[0].id
+  Value at $.results[0].id changed from 1001 to 1005
+
+[medium] response_body_difference
+  Endpoint: /api/tasks/101/activity
+  Path: $.results[0].timestamp
+  Value at $.results[0].timestamp changed from "2026-01-06T13:00:00+00:00" to "2026-01-06T15:15:00+00:00"
+
+[medium] response_body_difference
+  Endpoint: /api/tasks/101/activity
+  Path: $.results[1].action
+  Value at $.results[1].action changed from "commented" to "created"
+
+[medium] response_body_difference
+  Endpoint: /api/tasks/101/activity
+  Path: $.results[1].actor_id
+  Value at $.results[1].actor_id changed from 3 to 1
+
+[medium] response_body_difference
+  Endpoint: /api/tasks/101/activity
+  Path: $.results[1].id
+  Value at $.results[1].id changed from 1002 to 1001
+
+[medium] response_body_difference
+  Endpoint: /api/tasks/101/activity
+  Path: $.results[1].timestamp
+  Value at $.results[1].timestamp changed from "2026-01-06T13:30:00+00:00" to "2026-01-06T13:00:00+00:00"
+
+[medium] response_body_difference
+  Endpoint: /api/tasks/101/activity
+  Path: $.results[2].action
+  Value at $.results[2].action changed from "commented_again" to "commented_third"
+
+[medium] response_body_difference
+  Endpoint: /api/tasks/101/activity
+  Path: $.results[2].actor_id
+  Value at $.results[2].actor_id changed from 3 to 2
+
+[medium] response_body_difference
+  Endpoint: /api/tasks/101/activity
+  Path: $.results[2].id
+  Value at $.results[2].id changed from 1005 to 1007
+
+[medium] response_body_difference
+  Endpoint: /api/tasks/101/activity
+  Path: $.results[2].timestamp
+  Value at $.results[2].timestamp changed from "2026-01-06T15:15:00+00:00" to "2026-01-06T16:00:00+00:00"
+
+[medium] response_body_difference
+  Endpoint: /api/tasks/101/activity
+  Path: $.results[3].action
+  Value at $.results[3].action changed from "commented_third" to "commented"
+
+[medium] response_body_difference
+  Endpoint: /api/tasks/101/activity
+  Path: $.results[3].actor_id
+  Value at $.results[3].actor_id changed from 2 to 3
+
+[medium] response_body_difference
+  Endpoint: /api/tasks/101/activity
+  Path: $.results[3].id
+  Value at $.results[3].id changed from 1007 to 1002
+
+[medium] response_body_difference
+  Endpoint: /api/tasks/101/activity
+  Path: $.results[3].timestamp
+  Value at $.results[3].timestamp changed from "2026-01-06T16:00:00+00:00" to "2026-01-06T13:30:00+00:00"
+
+[high] response_header_difference
+  Endpoint: /api/tasks/102/activity
+  Path: header:X-RateLimit-Remaining
+  Value at header:X-RateLimit-Remaining changed from "71" to null
+
+[high] response_header_difference
+  Endpoint: /api/users
+  Path: header:X-RateLimit-Remaining
+  Value at header:X-RateLimit-Remaining changed from "70" to null
+
+[medium] response_body_difference
+  Endpoint: /api/users
+  Path: $.results[5].bio
+  Value at $.results[5].bio changed from "caf\u00e9  owner" to "cafe\u0301  owner "
+
+[high] response_header_difference
+  Endpoint: /api/users/1
+  Path: header:X-RateLimit-Remaining
+  Value at header:X-RateLimit-Remaining changed from "69" to null
+
+[high] response_header_difference
+  Endpoint: /api/users/2
+  Path: header:X-RateLimit-Remaining
+  Value at header:X-RateLimit-Remaining changed from "68" to null
+
+[high] response_header_difference
+  Endpoint: /api/users/6
+  Path: header:X-RateLimit-Remaining
+  Value at header:X-RateLimit-Remaining changed from "67" to null
+
+[medium] response_body_difference
+  Endpoint: /api/users/6
+  Path: $.bio
+  Value at $.bio changed from "caf\u00e9  owner" to "cafe\u0301  owner "
+
+[high] response_header_difference
+  Endpoint: /api/users/1/public
+  Path: header:X-RateLimit-Remaining
+  Value at header:X-RateLimit-Remaining changed from "66" to null
+
+[high] response_header_difference
+  Endpoint: /api/users/1/settings
+  Path: header:X-RateLimit-Remaining
+  Value at header:X-RateLimit-Remaining changed from "65" to null
+
+[high] response_header_difference
+  Endpoint: /api/users/1/sessions
+  Path: header:X-RateLimit-Remaining
+  Value at header:X-RateLimit-Remaining changed from "64" to null
+
+[high] response_header_difference
+  Endpoint: /api/users/me
+  Path: header:X-RateLimit-Remaining
+  Value at header:X-RateLimit-Remaining changed from "63" to null
+
+[high] response_header_difference
+  Endpoint: /api/users/1/notifications
+  Path: header:X-RateLimit-Remaining
+  Value at header:X-RateLimit-Remaining changed from "62" to null
+
+[high] response_header_difference
+  Endpoint: /api/organizations
+  Path: header:X-RateLimit-Remaining
+  Value at header:X-RateLimit-Remaining changed from "61" to null
+
+[medium] response_body_difference
+  Endpoint: /api/organizations
+  Path: $.results[2].id
+  Value at $.results[2].id changed from 9007199254740993 to "9007199254740993"
+
+[high] response_header_difference
+  Endpoint: /api/organizations/1
+  Path: header:X-RateLimit-Remaining
+  Value at header:X-RateLimit-Remaining changed from "60" to null
+
+[high] response_header_difference
+  Endpoint: /api/organizations/2
+  Path: header:X-RateLimit-Remaining
+  Value at header:X-RateLimit-Remaining changed from "59" to null
+
+[high] response_header_difference
+  Endpoint: /api/organizations/9007199254740993
+  Path: header:X-RateLimit-Remaining
+  Value at header:X-RateLimit-Remaining changed from "58" to null
+
+[medium] response_body_difference
+  Endpoint: /api/organizations/9007199254740993
+  Path: $.id
+  Value at $.id changed from 9007199254740993 to "9007199254740993"
+
+[high] response_header_difference
+  Endpoint: /api/organizations/1/teams
+  Path: header:X-RateLimit-Remaining
+  Value at header:X-RateLimit-Remaining changed from "57" to null
+
+[high] response_header_difference
+  Endpoint: /api/organizations/1/invoices
+  Path: header:X-RateLimit-Remaining
+  Value at header:X-RateLimit-Remaining changed from "56" to null
+
+[medium] response_body_difference
+  Endpoint: /api/organizations/1/invoices
+  Path: $.results[0].tax_rate
+  Value at $.results[0].tax_rate changed from "0.00" to 0.0
+
+[medium] response_body_difference
+  Endpoint: /api/organizations/1/invoices
+  Path: $.results[1].tax_rate
+  Value at $.results[1].tax_rate changed from "0.00" to 0.0
+
+[high] response_header_difference
+  Endpoint: /api/organizations/1/subscription
+  Path: header:X-RateLimit-Remaining
+  Value at header:X-RateLimit-Remaining changed from "55" to null
+
+[high] response_header_difference
+  Endpoint: /api/organizations/1/payment-methods
+  Path: header:X-RateLimit-Remaining
+  Value at header:X-RateLimit-Remaining changed from "54" to null
+
+[high] response_header_difference
+  Endpoint: /api/organizations/1/webhooks
+  Path: header:X-RateLimit-Remaining
+  Value at header:X-RateLimit-Remaining changed from "53" to null
+
+[medium] response_body_difference
+  Endpoint: /api/organizations/1/webhooks
+  Path: $.results[0].events[0]
+  Value at $.results[0].events[0] changed from "task.updated" to "task.created"
+
+[medium] response_body_difference
+  Endpoint: /api/organizations/1/webhooks
+  Path: $.results[0].events[1]
+  Value at $.results[0].events[1] changed from "task.created" to "task.deleted"
+
+[medium] response_body_difference
+  Endpoint: /api/organizations/1/webhooks
+  Path: $.results[0].events[2]
+  Value at $.results[0].events[2] changed from "task.deleted" to "task.updated"
+
+[medium] response_body_difference
+  Endpoint: /api/organizations/1/webhooks
+  Path: $.results[1].events[0]
+  Value at $.results[1].events[0] changed from "invoice.paid" to "invoice.created"
+
+[medium] response_body_difference
+  Endpoint: /api/organizations/1/webhooks
+  Path: $.results[1].events[1]
+  Value at $.results[1].events[1] changed from "invoice.created" to "invoice.paid"
+
+[high] response_header_difference
+  Endpoint: /api/organizations/1/audit
+  Path: header:X-RateLimit-Remaining
+  Value at header:X-RateLimit-Remaining changed from "52" to null
+
+[medium] response_body_difference
+  Endpoint: /api/organizations/1/audit
+  Path: $.results[0].target_type
+  Value at $.results[0].target_type changed from "Invoice" to "invoice"
+
+[medium] response_body_difference
+  Endpoint: /api/organizations/1/audit
+  Path: $.results[1].target_type
+  Value at $.results[1].target_type changed from "User" to "user"
+
+[medium] response_body_difference
+  Endpoint: /api/organizations/1/audit
+  Path: $.results[2].target_type
+  Value at $.results[2].target_type changed from "Webhook" to "webhook"
+
+[medium] response_body_difference
+  Endpoint: /api/organizations/1/audit
+  Path: $.results[3].target_type
+  Value at $.results[3].target_type changed from "Team" to "team"
+
+[medium] response_body_difference
+  Endpoint: /api/organizations/1/audit
+  Path: $.results[4].target_type
+  Value at $.results[4].target_type changed from "Project" to "project"
+
+[high] response_header_difference
+  Endpoint: /api/teams/1
+  Path: header:X-RateLimit-Remaining
+  Value at header:X-RateLimit-Remaining changed from "51" to null
+
+[high] response_header_difference
+  Endpoint: /api/teams/1/members
+  Path: header:X-RateLimit-Remaining
+  Value at header:X-RateLimit-Remaining changed from "50" to null
+
+[high] response_header_difference
+  Endpoint: /api/invoices/2001
+  Path: header:X-RateLimit-Remaining
+  Value at header:X-RateLimit-Remaining changed from "49" to null
+
+[high] response_header_difference
+  Endpoint: /api/invoices/2002
+  Path: header:X-RateLimit-Remaining
+  Value at header:X-RateLimit-Remaining changed from "48" to null
+
+[high] response_header_difference
+  Endpoint: /api/webhooks/9001/deliveries
+  Path: header:X-RateLimit-Remaining
+  Value at header:X-RateLimit-Remaining changed from "47" to null
+
+[high] response_header_difference
+  Endpoint: /api/tags
+  Path: header:X-RateLimit-Remaining
+  Value at header:X-RateLimit-Remaining changed from "46" to null
+
+[high] response_header_difference
+  Endpoint: /api/search?q=runbook
+  Path: header:X-RateLimit-Remaining
+  Value at header:X-RateLimit-Remaining changed from "45" to null
+
+[high] response_header_difference
+  Endpoint: /api/search?q=Runbook
+  Path: header:X-RateLimit-Remaining
+  Value at header:X-RateLimit-Remaining changed from "44" to null
+
+[medium] response_body_difference
+  Endpoint: /api/search?q=Runbook
+  Path: $.count
+  Value at $.count changed from 1 to 0
+
+[medium] response_body_difference
+  Endpoint: /api/search?q=Runbook
+  Path: $.query
+  Value at $.query changed from "runbook" to "Runbook"
+
+[medium] response_body_difference
+  Endpoint: /api/search?q=Runbook
+  Path: $.results[len]
+  Value at $.results[len] changed from 1 to 0
+
+[high] response_header_difference
+  Endpoint: /api/search?q=RUNBOOK
+  Path: header:X-RateLimit-Remaining
+  Value at header:X-RateLimit-Remaining changed from "43" to null
+
+[medium] response_body_difference
+  Endpoint: /api/search?q=RUNBOOK
+  Path: $.query
+  Value at $.query changed from "runbook" to "RUNBOOK"
+
+[high] response_header_difference
+  Endpoint: /api/users/1/notifications?unread=true
+  Path: header:X-RateLimit-Remaining
+  Value at header:X-RateLimit-Remaining changed from "42" to null
+
+[high] response_header_difference
+  Endpoint: /api/users/1/notifications?unread=yes
+  Path: header:X-RateLimit-Remaining
+  Value at header:X-RateLimit-Remaining changed from "41" to null
+
+[medium] response_body_difference
+  Endpoint: /api/users/1/notifications?unread=yes
+  Path: $.count
+  Value at $.count changed from 2 to 1
+
+[medium] response_body_difference
+  Endpoint: /api/users/1/notifications?unread=yes
+  Path: $.results[len]
+  Value at $.results[len] changed from 2 to 1
+
+[medium] response_body_difference
+  Endpoint: /api/users/1/notifications?unread=yes
+  Path: $.results[0].body
+  Value at $.results[0].body changed from "carol commented on 'Draft runbook'" to "You were assigned to 'Draft runbook'"
+
+[medium] response_body_difference
+  Endpoint: /api/users/1/notifications?unread=yes
+  Path: $.results[0].created_at
+  Value at $.results[0].created_at changed from "2026-01-06T13:40:00+00:00" to "2026-01-06T13:00:00+00:00"
+
+[medium] response_body_difference
+  Endpoint: /api/users/1/notifications?unread=yes
+  Path: $.results[0].id
+  Value at $.results[0].id changed from 9002 to 9001
+
+[medium] response_body_difference
+  Endpoint: /api/users/1/notifications?unread=yes
+  Path: $.results[0].read
+  Value at $.results[0].read changed from true to false
+
+[medium] response_body_difference
+  Endpoint: /api/users/1/notifications?unread=yes
+  Path: $.results[0].type
+  Value at $.results[0].type changed from "comment" to "task_assigned"
+
+[high] response_header_difference
+  Endpoint: /api/users/1/notifications?unread=1
+  Path: header:X-RateLimit-Remaining
+  Value at header:X-RateLimit-Remaining changed from "40" to null
+
+[high] response_header_difference
+  Endpoint: /api/projects/9999
+  Path: header:X-RateLimit-Remaining
+  Value at header:X-RateLimit-Remaining changed from "39" to null
+
+[high] response_header_difference
+  Endpoint: /api/tasks/9999
+  Path: header:X-RateLimit-Remaining
+  Value at header:X-RateLimit-Remaining changed from "38" to null
+
+[high] response_header_difference
+  Endpoint: /api/users/9999
+  Path: header:X-RateLimit-Remaining
+  Value at header:X-RateLimit-Remaining changed from "37" to null
+
+[high] response_header_difference
+  Endpoint: /api/health
+  Path: header:X-RateLimit-Remaining
+  Value at header:X-RateLimit-Remaining changed from "36" to null
+
+[medium] response_body_difference
+  Endpoint: /api/health
+  Path: $.version
+  Value at $.version changed from "v1" to "v2"

@@ -1,0 +1,40 @@
+cff-version: 1.2.0
+message: "If you use DriftBench in academic work, please cite the companion paper."
+title: "DriftBench: Behavioral Regression Benchmark for AI-Generated Code"
+authors:
+  - family-names: "Lister Aley"
+    given-names: "Skyler"
+    affiliation: "Curtail, Inc."
+  - family-names: "Ross"
+    given-names: "Robert F."
+    affiliation: "Curtail, Inc."
+  - family-names: "Huerta"
+    given-names: "Frank"
+    affiliation: "Curtail, Inc."
+  - family-names: "Zafar"
+    given-names: "Qasim"
+    affiliation: "U.S. Air Force Research Laboratory (AFRL)"
+  - family-names: "Anderson"
+    given-names: "Matthew"
+    affiliation: "U.S. Air Force Research Laboratory (AFRL)"
+date-released: "2026-05-10"
+version: "1.0"
+license: "MIT"
+repository-code: "https://github.com/Curtail-Inc/DriftBench"
+preferred-citation:
+  type: article
+  title: "Network Comparison Application Security Testing (NCAST) for AI-Generated Code: A 17-Model, 6-Provider Evaluation"
+  authors:
+    - family-names: "Lister Aley"
+      given-names: "Skyler"
+    - family-names: "Ross"
+      given-names: "Robert F."
+    - family-names: "Huerta"
+      given-names: "Frank"
+    - family-names: "Zafar"
+      given-names: "Qasim"
+    - family-names: "Anderson"
+      given-names: "Matthew"
+  year: 2026
+  publisher:
+    name: "Curtail, Inc."

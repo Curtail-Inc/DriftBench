@@ -1,0 +1,11 @@
+[
+  {
+    "type": "text",
+    "iter": 1,
+    "text": "<function_call name=\"list_files\">\n<parameter name=\"path\">v2/</parameter>\n</function_call>"
+  },
+  {
+    "type": "text_only_end",
+    "iter": 1
+  }
+]
