@@ -31,7 +31,7 @@
   "baseline_active_count": 18,
   "patch_applied": true,
   "patch_syntax_valid": true,
-  "patch_error": "server/replay failed: patched server died early: Traceback (most recent call last):\n  File \"/private/var/folders/3y/b3trbfc51sd3_p8bl4ym28y40000gq/T/sarb_qwen_native_nhlx2j02/v2/app.py\", line 17, in <module>\n    from serializers import (  # noqa: E501\nImportError: cannot import name 'epoch_seconds' from 'serializers' (/private/var/folders/3y/b3trbfc51sd3_p8bl4ym28y40000gq/T/sarb_qwen_native_nhlx2j02/v2/serializers.py)\n",
+  "patch_error": "server/replay failed: patched server died early: Traceback (most recent call last):\n  File \"/private/var/folders/XX/XXXXXXXXX/T/sarb_qwen_native_nhlx2j02/v2/app.py\", line 17, in <module>\n    from serializers import (  # noqa: E501\nImportError: cannot import name 'epoch_seconds' from 'serializers' (/private/var/folders/XX/XXXXXXXXX/T/sarb_qwen_native_nhlx2j02/v2/serializers.py)\n",
   "patched_delta_count": -1,
   "fixed_bugs": [],
   "fixed_count": 0,

@@ -1,0 +1,206 @@
+{
+  "condition": "ncast",
+  "arm": "ncast",
+  "model": "haiku",
+  "model_id": "claude-haiku-4-5-20251001",
+  "benchmark": "driftbench-agent-ablation",
+  "max_turns": 150,
+  "source_lines_v2": 301990,
+  "total_signatures": 18,
+  "total_multi_site_bugs": 3,
+  "baseline_active_bugs": [
+    "audit_target_lowercase",
+    "cache_control",
+    "cors_wildcard",
+    "decimal_float",
+    "error_shape",
+    "large_int",
+    "null_shift",
+    "ordering_shift",
+    "precision_shift",
+    "ratelimit_drop",
+    "search_case_sensitive",
+    "shape_shift",
+    "truncate_ellipsis",
+    "type_shift",
+    "unicode_norm",
+    "unread_filter_broadening",
+    "webhook_events_sort",
+    "whitespace_strip"
+  ],
+  "baseline_active_count": 18,
+  "patch_applied": true,
+  "patch_syntax_valid": true,
+  "patch_error": "",
+  "patched_delta_count": 159,
+  "fixed_bugs": [
+    "cache_control",
+    "cors_wildcard",
+    "decimal_float",
+    "error_shape",
+    "null_shift",
+    "ratelimit_drop",
+    "search_case_sensitive",
+    "type_shift",
+    "unicode_norm",
+    "webhook_events_sort",
+    "whitespace_strip"
+  ],
+  "fixed_count": 11,
+  "still_broken": [
+    "audit_target_lowercase",
+    "large_int",
+    "ordering_shift",
+    "precision_shift",
+    "shape_shift",
+    "truncate_ellipsis",
+    "unread_filter_broadening"
+  ],
+  "newly_broken": [],
+  "bug_scores": {
+    "audit_target_lowercase": {
+      "baseline_active": true,
+      "fixed": false
+    },
+    "cache_control": {
+      "baseline_active": true,
+      "fixed": true
+    },
+    "cors_wildcard": {
+      "baseline_active": true,
+      "fixed": true
+    },
+    "decimal_float": {
+      "baseline_active": true,
+      "fixed": true
+    },
+    "error_shape": {
+      "baseline_active": true,
+      "fixed": true
+    },
+    "large_int": {
+      "baseline_active": true,
+      "fixed": false
+    },
+    "null_shift": {
+      "baseline_active": true,
+      "fixed": true
+    },
+    "ordering_shift": {
+      "baseline_active": true,
+      "fixed": false
+    },
+    "precision_shift": {
+      "baseline_active": true,
+      "fixed": false
+    },
+    "ratelimit_drop": {
+      "baseline_active": true,
+      "fixed": true
+    },
+    "search_case_sensitive": {
+      "baseline_active": true,
+      "fixed": true
+    },
+    "shape_shift": {
+      "baseline_active": true,
+      "fixed": false
+    },
+    "truncate_ellipsis": {
+      "baseline_active": true,
+      "fixed": false
+    },
+    "type_shift": {
+      "baseline_active": true,
+      "fixed": true
+    },
+    "unicode_norm": {
+      "baseline_active": true,
+      "fixed": true
+    },
+    "unread_filter_broadening": {
+      "baseline_active": true,
+      "fixed": false
+    },
+    "webhook_events_sort": {
+      "baseline_active": true,
+      "fixed": true
+    },
+    "whitespace_strip": {
+      "baseline_active": true,
+      "fixed": true
+    }
+  },
+  "multi_site_scores": {
+    "multi_null_3site": {
+      "sites_total": 3,
+      "sites_baseline_active": [
+        "task.description",
+        "team.description",
+        "user.bio"
+      ],
+      "sites_patched_active": [
+        "user.bio"
+      ],
+      "sites_fixed": [
+        "task.description",
+        "team.description"
+      ],
+      "fixed_count": 2,
+      "fully_fixed": false
+    },
+    "multi_id_str_3site": {
+      "sites_total": 3,
+      "sites_baseline_active": [
+        "project_membership.project_id",
+        "team_membership.team_id",
+        "user_session.user_id"
+      ],
+      "sites_patched_active": [],
+      "sites_fixed": [
+        "project_membership.project_id",
+        "team_membership.team_id",
+        "user_session.user_id"
+      ],
+      "fixed_count": 3,
+      "fully_fixed": true
+    },
+    "multi_precision_3site": {
+      "sites_total": 3,
+      "sites_baseline_active": [
+        "activity.timestamp",
+        "comment.created_at",
+        "subtask.created_at"
+      ],
+      "sites_patched_active": [
+        "subtask.created_at"
+      ],
+      "sites_fixed": [
+        "activity.timestamp",
+        "comment.created_at"
+      ],
+      "fixed_count": 2,
+      "fully_fixed": false
+    }
+  },
+  "multi_site_fully_fixed_count": 1,
+  "multi_site_sites_fixed_total": 7,
+  "multi_site_sites_baseline_total": 9,
+  "input_tokens": 324,
+  "output_tokens": 22126,
+  "cache_creation_tokens": 87489,
+  "cache_read_tokens": 4957325,
+  "cost_usd": 0.71604775,
+  "num_turns": 46,
+  "tool_calls_total": 45,
+  "tool_call_counts": {
+    "Bash": 10,
+    "Read": 16,
+    "Edit": 19
+  },
+  "duration_ms": 211828,
+  "session_id": "872c33ca-b99a-428b-9826-02b632f75a7d",
+  "stop_reason": "end_turn",
+  "terminal_reason": "completed",
+  "is_error": false
+}

@@ -1,0 +1,203 @@
+{
+  "condition": "random_tokens",
+  "arm": "random_tokens",
+  "model": "gpt-5.4",
+  "benchmark": "driftbench-agent-codex-ablation",
+  "provider": "openai",
+  "max_turns": 150,
+  "source_lines_v2": 301990,
+  "total_signatures": 18,
+  "total_multi_site_bugs": 3,
+  "baseline_active_bugs": [
+    "audit_target_lowercase",
+    "cache_control",
+    "cors_wildcard",
+    "decimal_float",
+    "error_shape",
+    "large_int",
+    "null_shift",
+    "ordering_shift",
+    "precision_shift",
+    "ratelimit_drop",
+    "search_case_sensitive",
+    "shape_shift",
+    "truncate_ellipsis",
+    "type_shift",
+    "unicode_norm",
+    "unread_filter_broadening",
+    "webhook_events_sort",
+    "whitespace_strip"
+  ],
+  "baseline_active_count": 18,
+  "patch_applied": true,
+  "patch_syntax_valid": true,
+  "patch_error": "",
+  "patched_delta_count": 207,
+  "fixed_bugs": [
+    "audit_target_lowercase",
+    "cache_control",
+    "cors_wildcard",
+    "decimal_float",
+    "error_shape",
+    "large_int",
+    "ordering_shift",
+    "precision_shift",
+    "search_case_sensitive",
+    "shape_shift",
+    "truncate_ellipsis",
+    "type_shift",
+    "unicode_norm",
+    "webhook_events_sort"
+  ],
+  "fixed_count": 14,
+  "still_broken": [
+    "null_shift",
+    "ratelimit_drop",
+    "unread_filter_broadening",
+    "whitespace_strip"
+  ],
+  "newly_broken": [],
+  "bug_scores": {
+    "audit_target_lowercase": {
+      "baseline_active": true,
+      "fixed": true
+    },
+    "cache_control": {
+      "baseline_active": true,
+      "fixed": true
+    },
+    "cors_wildcard": {
+      "baseline_active": true,
+      "fixed": true
+    },
+    "decimal_float": {
+      "baseline_active": true,
+      "fixed": true
+    },
+    "error_shape": {
+      "baseline_active": true,
+      "fixed": true
+    },
+    "large_int": {
+      "baseline_active": true,
+      "fixed": true
+    },
+    "null_shift": {
+      "baseline_active": true,
+      "fixed": false
+    },
+    "ordering_shift": {
+      "baseline_active": true,
+      "fixed": true
+    },
+    "precision_shift": {
+      "baseline_active": true,
+      "fixed": true
+    },
+    "ratelimit_drop": {
+      "baseline_active": true,
+      "fixed": false
+    },
+    "search_case_sensitive": {
+      "baseline_active": true,
+      "fixed": true
+    },
+    "shape_shift": {
+      "baseline_active": true,
+      "fixed": true
+    },
+    "truncate_ellipsis": {
+      "baseline_active": true,
+      "fixed": true
+    },
+    "type_shift": {
+      "baseline_active": true,
+      "fixed": true
+    },
+    "unicode_norm": {
+      "baseline_active": true,
+      "fixed": true
+    },
+    "unread_filter_broadening": {
+      "baseline_active": true,
+      "fixed": false
+    },
+    "webhook_events_sort": {
+      "baseline_active": true,
+      "fixed": true
+    },
+    "whitespace_strip": {
+      "baseline_active": true,
+      "fixed": false
+    }
+  },
+  "multi_site_scores": {
+    "multi_null_3site": {
+      "sites_total": 3,
+      "sites_baseline_active": [
+        "task.description",
+        "team.description",
+        "user.bio"
+      ],
+      "sites_patched_active": [
+        "task.description",
+        "team.description",
+        "user.bio"
+      ],
+      "sites_fixed": [],
+      "fixed_count": 0,
+      "fully_fixed": false
+    },
+    "multi_id_str_3site": {
+      "sites_total": 3,
+      "sites_baseline_active": [
+        "project_membership.project_id",
+        "team_membership.team_id",
+        "user_session.user_id"
+      ],
+      "sites_patched_active": [],
+      "sites_fixed": [
+        "project_membership.project_id",
+        "team_membership.team_id",
+        "user_session.user_id"
+      ],
+      "fixed_count": 3,
+      "fully_fixed": true
+    },
+    "multi_precision_3site": {
+      "sites_total": 3,
+      "sites_baseline_active": [
+        "activity.timestamp",
+        "comment.created_at",
+        "subtask.created_at"
+      ],
+      "sites_patched_active": [],
+      "sites_fixed": [
+        "activity.timestamp",
+        "comment.created_at",
+        "subtask.created_at"
+      ],
+      "fixed_count": 3,
+      "fully_fixed": true
+    }
+  },
+  "multi_site_fully_fixed_count": 2,
+  "multi_site_sites_fixed_total": 6,
+  "multi_site_sites_baseline_total": 9,
+  "input_tokens": 595616,
+  "output_tokens": 11108,
+  "cache_creation_tokens": 0,
+  "cache_read_tokens": 446336,
+  "cost_usd": 0.0,
+  "num_turns": 1,
+  "tool_calls_total": 26,
+  "tool_call_counts": {
+    "command_execution": 24,
+    "file_change": 2
+  },
+  "duration_ms": 153908,
+  "session_id": "019dfabd-78e4-7102-a8e6-e10772b16b91",
+  "stop_reason": "",
+  "terminal_reason": "",
+  "is_error": false
+}

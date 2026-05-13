@@ -25,8 +25,8 @@ scored on whether they correctly fix the 21 planted defects in v2.
 | `source_v2/` | Source tree with planted defects applied. Both functional-test suites pass; the defects are silent regressions revealed only by behavioral comparison. |
 | `replay_corpus/record_deltas.py` | Differential-testing harness: hits v1 and v2 at a fixed set of endpoints, emits structured delta records. |
 | `replay_corpus/deltas.txt` | Sample captured deltas between unpatched v1 and v2. |
-| `trials/` | Per-trial JSONs from the v5 paper's 17-model evaluation lineup (Anthropic, OpenAI, Google, xAI, Alibaba Qwen, DeepSeek), blind agent mode. |
-| `scripts/` | Analysis scripts that materialize the paper's headline numbers from the trial corpus. |
+| `trials/` | Per-trial JSONs from the v5 paper's 17-model evaluation lineup (Anthropic, OpenAI, Google, xAI, Alibaba Qwen, DeepSeek), blind agent mode. v1.1 adds `trials/driftbench_agent_ablation_blind/` and `trials/driftbench_agent_ablation_codex_blind/` containing the full n=30 four-arm length-matched ablation corpus on five frontier subscription cells (600 trials). |
+| `scripts/` | Analysis scripts that materialize the paper's headline numbers from the trial corpus. `analyze_v5_3_ablation.py` is the v5.3+v5.4 n=10 ablation analyzer; `analyze_v5_5_n30_extension.py` (added v1.1) is the n=30 robustness-extension analyzer with `--n` flag to reproduce either corpus. |
 | `harness/` | Reference agent-harness implementations for each of the six providers tested. |
 | `requirements.txt`, `build.sh` | Pinned Python environment and reproducer script. |
 

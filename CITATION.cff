@@ -17,8 +17,8 @@ authors:
   - family-names: "Anderson"
     given-names: "Matthew"
     affiliation: "U.S. Air Force Research Laboratory (AFRL)"
-date-released: "2026-05-10"
-version: "1.0"
+date-released: "2026-05-12"
+version: "1.1"
 license: "MIT"
 repository-code: "https://github.com/Curtail-Inc/DriftBench"
 identifiers:
