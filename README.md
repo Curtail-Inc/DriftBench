@@ -76,8 +76,15 @@ MIT. See `LICENSE`.
 
 ## Version
 
-`driftbench-v1.2`, released 2026-06.
+`driftbench-v1.3`, released 2026-06.
 
+- **v1.3** — re-measures the DeepSeek V4 Flash **control** cell at n=5 after one
+  of the original n=3 control trials was found to carry a provider-side
+  `is_error` flag (an OpenRouter→SiliconFlow HTTP 400 whose partial patch was
+  scored regardless), which had inflated the control mean (control 3.0→3.8,
+  improvement +133%→+84%). The clean n=5 control replaces the contaminated n=3,
+  and the swap also drops an incidental OpenRouter request-id string that the
+  errored trial's log had carried.
 - **v1.2** — extends the trial corpus with cross-lab follow-on cells (Zhipu
   GLM-5.1, Moonshot Kimi K2.6, MiniMax M2.5, StepFun 3.7-flash, ByteDance
   Seed-2.0-Lite, Mistral Devstral 2) and the Opus 4.8 four-arm ablation cell;

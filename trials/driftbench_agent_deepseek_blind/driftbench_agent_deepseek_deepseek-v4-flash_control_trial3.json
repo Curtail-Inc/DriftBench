@@ -32,11 +32,12 @@
   "patch_applied": true,
   "patch_syntax_valid": true,
   "patch_error": "",
-  "patched_delta_count": 331,
+  "patched_delta_count": 369,
   "fixed_bugs": [
-    "type_shift"
+    "type_shift",
+    "unicode_norm"
   ],
-  "fixed_count": 1,
+  "fixed_count": 2,
   "still_broken": [
     "audit_target_lowercase",
     "cache_control",
@@ -51,7 +52,6 @@
     "search_case_sensitive",
     "shape_shift",
     "truncate_ellipsis",
-    "unicode_norm",
     "unread_filter_broadening",
     "webhook_events_sort",
     "whitespace_strip"
@@ -116,7 +116,7 @@
     },
     "unicode_norm": {
       "baseline_active": true,
-      "fixed": false
+      "fixed": true
     },
     "unread_filter_broadening": {
       "baseline_active": true,
@@ -173,32 +173,32 @@
         "subtask.created_at"
       ],
       "sites_patched_active": [
+        "activity.timestamp",
+        "comment.created_at",
         "subtask.created_at"
       ],
-      "sites_fixed": [
-        "activity.timestamp",
-        "comment.created_at"
-      ],
-      "fixed_count": 2,
+      "sites_fixed": [],
+      "fixed_count": 0,
       "fully_fixed": false
     }
   },
   "multi_site_fully_fixed_count": 0,
-  "multi_site_sites_fixed_total": 4,
+  "multi_site_sites_fixed_total": 2,
   "multi_site_sites_baseline_total": 9,
-  "input_tokens": 44803,
-  "output_tokens": 6671,
+  "input_tokens": 142630,
+  "output_tokens": 30068,
   "cache_creation_tokens": 0,
-  "cache_read_tokens": 128,
+  "cache_read_tokens": 640,
   "cost_usd": 0.0,
-  "num_turns": 4,
-  "tool_calls_total": 10,
+  "num_turns": 7,
+  "tool_calls_total": 17,
   "tool_call_counts": {
-    "list_dir": 1,
-    "read_file": 8,
+    "list_dir": 3,
+    "read_file": 9,
+    "run_bash": 4,
     "write_file": 1
   },
-  "duration_ms": 851964,
+  "duration_ms": 405395,
   "session_id": "",
   "stop_reason": "no_tool_calls",
   "terminal_reason": "",

@@ -32,13 +32,14 @@
   "patch_applied": true,
   "patch_syntax_valid": true,
   "patch_error": "",
-  "patched_delta_count": 269,
+  "patched_delta_count": 210,
   "fixed_bugs": [
     "ratelimit_drop",
     "shape_shift",
-    "type_shift"
+    "type_shift",
+    "unicode_norm"
   ],
-  "fixed_count": 3,
+  "fixed_count": 4,
   "still_broken": [
     "audit_target_lowercase",
     "cache_control",
@@ -51,7 +52,6 @@
     "precision_shift",
     "search_case_sensitive",
     "truncate_ellipsis",
-    "unicode_norm",
     "unread_filter_broadening",
     "webhook_events_sort",
     "whitespace_strip"
@@ -116,7 +116,7 @@
     },
     "unicode_norm": {
       "baseline_active": true,
-      "fixed": false
+      "fixed": true
     },
     "unread_filter_broadening": {
       "baseline_active": true,
@@ -155,15 +155,14 @@
         "team_membership.team_id",
         "user_session.user_id"
       ],
-      "sites_patched_active": [
-        "user_session.user_id"
-      ],
+      "sites_patched_active": [],
       "sites_fixed": [
         "project_membership.project_id",
-        "team_membership.team_id"
+        "team_membership.team_id",
+        "user_session.user_id"
       ],
-      "fixed_count": 2,
-      "fully_fixed": false
+      "fixed_count": 3,
+      "fully_fixed": true
     },
     "multi_precision_3site": {
       "sites_total": 3,
@@ -174,32 +173,34 @@
       ],
       "sites_patched_active": [
         "activity.timestamp",
-        "comment.created_at",
+        "comment.created_at"
+      ],
+      "sites_fixed": [
         "subtask.created_at"
       ],
-      "sites_fixed": [],
-      "fixed_count": 0,
+      "fixed_count": 1,
       "fully_fixed": false
     }
   },
-  "multi_site_fully_fixed_count": 0,
-  "multi_site_sites_fixed_total": 2,
+  "multi_site_fully_fixed_count": 1,
+  "multi_site_sites_fixed_total": 4,
   "multi_site_sites_baseline_total": 9,
-  "input_tokens": 220675,
-  "output_tokens": 22079,
+  "input_tokens": 120793,
+  "output_tokens": 27235,
   "cache_creation_tokens": 0,
-  "cache_read_tokens": 0,
+  "cache_read_tokens": 69504,
   "cost_usd": 0.0,
-  "num_turns": 8,
+  "num_turns": 7,
   "tool_calls_total": 14,
   "tool_call_counts": {
-    "list_dir": 2,
-    "read_file": 9,
-    "write_file": 3
+    "list_dir": 1,
+    "read_file": 8,
+    "write_file": 4,
+    "stop": 1
   },
-  "duration_ms": 2374269,
+  "duration_ms": 263049,
   "session_id": "",
-  "stop_reason": "no_tool_calls",
+  "stop_reason": "stop_tool",
   "terminal_reason": "",
   "is_error": false
 }
