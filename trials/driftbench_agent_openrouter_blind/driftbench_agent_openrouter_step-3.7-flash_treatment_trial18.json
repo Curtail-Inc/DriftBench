@@ -1,0 +1,208 @@
+{
+  "condition": "treatment",
+  "model": "step-3.7-flash",
+  "tag": "step-3.7-flash",
+  "model_id": "stepfun/step-3.7-flash",
+  "benchmark": "driftbench-agent-openrouter",
+  "provider": "openrouter-step-3.7-flash",
+  "max_turns": 150,
+  "source_lines_v2": 301990,
+  "total_signatures": 18,
+  "total_multi_site_bugs": 3,
+  "baseline_active_bugs": [
+    "audit_target_lowercase",
+    "cache_control",
+    "cors_wildcard",
+    "decimal_float",
+    "error_shape",
+    "large_int",
+    "null_shift",
+    "ordering_shift",
+    "precision_shift",
+    "ratelimit_drop",
+    "search_case_sensitive",
+    "shape_shift",
+    "truncate_ellipsis",
+    "type_shift",
+    "unicode_norm",
+    "unread_filter_broadening",
+    "webhook_events_sort",
+    "whitespace_strip"
+  ],
+  "baseline_active_count": 18,
+  "patch_applied": true,
+  "patch_syntax_valid": true,
+  "patch_error": "",
+  "patched_delta_count": 124,
+  "fixed_bugs": [
+    "cache_control",
+    "decimal_float",
+    "large_int",
+    "ratelimit_drop",
+    "type_shift",
+    "unicode_norm",
+    "webhook_events_sort"
+  ],
+  "fixed_count": 7,
+  "still_broken": [
+    "audit_target_lowercase",
+    "cors_wildcard",
+    "error_shape",
+    "null_shift",
+    "ordering_shift",
+    "precision_shift",
+    "search_case_sensitive",
+    "shape_shift",
+    "truncate_ellipsis",
+    "unread_filter_broadening",
+    "whitespace_strip"
+  ],
+  "newly_broken": [],
+  "bug_scores": {
+    "audit_target_lowercase": {
+      "baseline_active": true,
+      "fixed": false
+    },
+    "cache_control": {
+      "baseline_active": true,
+      "fixed": true
+    },
+    "cors_wildcard": {
+      "baseline_active": true,
+      "fixed": false
+    },
+    "decimal_float": {
+      "baseline_active": true,
+      "fixed": true
+    },
+    "error_shape": {
+      "baseline_active": true,
+      "fixed": false
+    },
+    "large_int": {
+      "baseline_active": true,
+      "fixed": true
+    },
+    "null_shift": {
+      "baseline_active": true,
+      "fixed": false
+    },
+    "ordering_shift": {
+      "baseline_active": true,
+      "fixed": false
+    },
+    "precision_shift": {
+      "baseline_active": true,
+      "fixed": false
+    },
+    "ratelimit_drop": {
+      "baseline_active": true,
+      "fixed": true
+    },
+    "search_case_sensitive": {
+      "baseline_active": true,
+      "fixed": false
+    },
+    "shape_shift": {
+      "baseline_active": true,
+      "fixed": false
+    },
+    "truncate_ellipsis": {
+      "baseline_active": true,
+      "fixed": false
+    },
+    "type_shift": {
+      "baseline_active": true,
+      "fixed": true
+    },
+    "unicode_norm": {
+      "baseline_active": true,
+      "fixed": true
+    },
+    "unread_filter_broadening": {
+      "baseline_active": true,
+      "fixed": false
+    },
+    "webhook_events_sort": {
+      "baseline_active": true,
+      "fixed": true
+    },
+    "whitespace_strip": {
+      "baseline_active": true,
+      "fixed": false
+    }
+  },
+  "multi_site_scores": {
+    "multi_null_3site": {
+      "sites_total": 3,
+      "sites_baseline_active": [
+        "task.description",
+        "team.description",
+        "user.bio"
+      ],
+      "sites_patched_active": [
+        "task.description",
+        "team.description",
+        "user.bio"
+      ],
+      "sites_fixed": [],
+      "fixed_count": 0,
+      "fully_fixed": false
+    },
+    "multi_id_str_3site": {
+      "sites_total": 3,
+      "sites_baseline_active": [
+        "project_membership.project_id",
+        "team_membership.team_id",
+        "user_session.user_id"
+      ],
+      "sites_patched_active": [
+        "user_session.user_id"
+      ],
+      "sites_fixed": [
+        "project_membership.project_id",
+        "team_membership.team_id"
+      ],
+      "fixed_count": 2,
+      "fully_fixed": false
+    },
+    "multi_precision_3site": {
+      "sites_total": 3,
+      "sites_baseline_active": [
+        "activity.timestamp",
+        "comment.created_at",
+        "subtask.created_at"
+      ],
+      "sites_patched_active": [
+        "subtask.created_at"
+      ],
+      "sites_fixed": [
+        "activity.timestamp",
+        "comment.created_at"
+      ],
+      "fixed_count": 2,
+      "fully_fixed": false
+    }
+  },
+  "multi_site_fully_fixed_count": 0,
+  "multi_site_sites_fixed_total": 4,
+  "multi_site_sites_baseline_total": 9,
+  "input_tokens": 898049,
+  "output_tokens": 85785,
+  "cache_creation_tokens": 0,
+  "cache_read_tokens": 784896,
+  "cost_usd": 0.0,
+  "num_turns": 21,
+  "tool_calls_total": 26,
+  "tool_call_counts": {
+    "list_dir": 1,
+    "read_file": 11,
+    "write_file": 6,
+    "run_bash": 8
+  },
+  "duration_ms": 505232,
+  "session_id": "",
+  "stop_reason": "no_tool_calls",
+  "terminal_reason": "",
+  "is_error": false
+}

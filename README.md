@@ -25,8 +25,8 @@ scored on whether they correctly fix the 21 planted defects in v2.
 | `source_v2/` | Source tree with planted defects applied. Both functional-test suites pass; the defects are silent regressions revealed only by behavioral comparison. |
 | `replay_corpus/record_deltas.py` | Differential-testing harness: hits v1 and v2 at a fixed set of endpoints, emits structured delta records. |
 | `replay_corpus/deltas.txt` | Sample captured deltas between unpatched v1 and v2. |
-| `trials/` | Per-trial JSONs from the v5 paper's 17-model evaluation lineup (Anthropic, OpenAI, Google, xAI, Alibaba Qwen, DeepSeek), blind agent mode. v1.1 adds `trials/driftbench_agent_ablation_blind/` and `trials/driftbench_agent_ablation_codex_blind/` containing the full n=30 four-arm length-matched ablation corpus on five frontier subscription cells (600 trials). |
-| `scripts/` | Analysis scripts that materialize the paper's headline numbers from the trial corpus. `analyze_v5_3_ablation.py` is the v5.3+v5.4 n=10 ablation analyzer; `analyze_v5_5_n30_extension.py` (added v1.1) is the n=30 robustness-extension analyzer with `--n` flag to reproduce either corpus. |
+| `trials/` | Per-trial JSONs from the v5 paper's 17-model evaluation lineup (Anthropic, OpenAI, Google, xAI, Alibaba Qwen, DeepSeek), blind agent mode. v1.1 adds `trials/driftbench_agent_ablation_blind/` and `trials/driftbench_agent_ablation_codex_blind/` containing the full n=30 four-arm length-matched ablation corpus on five frontier subscription cells (600 trials). v1.2 adds cross-lab follow-on cells (`driftbench_agent_openrouter_blind/`, `driftbench_agent_kimi_native_blind/`, `driftbench_agent_devstral_native_blind/`, and GLM-5.1 trials in `driftbench_agent_blind/`) plus the Opus 4.8 ablation cell. |
+| `scripts/` | Analysis scripts that materialize the paper's headline numbers from the trial corpus. `analyze_v5_3_ablation.py` is the v5.3+v5.4 n=10 ablation analyzer; `analyze_v5_5_n30_extension.py` (added v1.1) is the n=30 robustness-extension analyzer with `--n` flag to reproduce either corpus. `analyze_reference_relativity.py` (added v1.2) shows that the behavioral-diff rescue concentrates on bugs whose wrongness is not in the candidate source — Spearman ≈ −0.6 between per-bug control fix rate and rescue, with a matched multi-site worked example. |
 | `harness/` | Reference agent-harness implementations for each of the six providers tested. |
 | `requirements.txt`, `build.sh` | Pinned Python environment and reproducer script. |
 
@@ -76,7 +76,16 @@ MIT. See `LICENSE`.
 
 ## Version
 
-`driftbench-v1.0`, released 2026-05.
+`driftbench-v1.2`, released 2026-06.
+
+- **v1.2** — extends the trial corpus with cross-lab follow-on cells (Zhipu
+  GLM-5.1, Moonshot Kimi K2.6, MiniMax M2.5, StepFun 3.7-flash, ByteDance
+  Seed-2.0-Lite, Mistral Devstral 2) and the Opus 4.8 four-arm ablation cell;
+  adds `scripts/analyze_reference_relativity.py`; tightens the v1.1
+  session-metadata scrub on a handful of transcripts.
+- **v1.1** — added the n=30 four-arm length-matched ablation corpus and a
+  session-metadata scrub.
+- **v1.0** — initial release.
 
 ## Related work
 
