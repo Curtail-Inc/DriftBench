@@ -76,8 +76,15 @@ MIT. See `LICENSE`.
 
 ## Version
 
-`driftbench-v1.3`, released 2026-06.
+`driftbench-v1.4`, released 2026-06.
 
+- **v1.4** — completes the Zhipu GLM-5.1 cross-lab cell to n=30 per arm,
+  matching the trial count used for the other cross-lab cells. v1.2 shipped
+  GLM-5.1 at n=16 because a provider-side rolling quota capped the run; the
+  remaining trials (control and treatment, 17–30) were collected on 2026-06-08
+  across several quota windows and are appended here — the original sixteen
+  trials are unchanged. GLM-5.1 at n=30: control 4.50 → treatment 17.63 bugs
+  fixed (+13.13; Mann–Whitney U=900, p=4.5e-12, rank-biserial +1.000).
 - **v1.3** — re-measures the DeepSeek V4 Flash **control** cell at n=5 after one
   of the original n=3 control trials was found to carry a provider-side
   `is_error` flag (an OpenRouter→SiliconFlow HTTP 400 whose partial patch was
